@@ -6,13 +6,10 @@
 using namespace std;
 
 int main() {
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
 
     long long n;
     long double w;
-    if (!(cin >> n >> w)) return 0;
-
+    cin >> n >> w;
     vector<long double> v(2 * n);
     for (int i = 0; i < 2 * n; i++) {
         cin >> v[i];
@@ -30,7 +27,7 @@ int main() {
         mx = mn * 2.0;
     }
 
-    long double m = (long double)n;
+    long double m = n;
     if (mn * m + mx * m > w) {
         mn = w / (3.0 * m);
         if (mn * 2.0 > max1) {
